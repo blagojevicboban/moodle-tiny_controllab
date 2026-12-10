@@ -1,6 +1,6 @@
 <div>
   <p><strong>Tiny ControlLab: Insert Control Systems from the Editor</strong></p>
-  <p><em>A TinyMCE button that opens the ControlLab builder, so teachers choose an exercise or set up a control system and insert it into any page, book, lesson or quiz text.</em></p>
+  <p><em>A TinyMCE button that opens the ControlLab builder so teachers can pick an exercise or design a control system and embed it into any page, book, lesson or quiz text.</em></p>
   <div>
     <a href="https://github.com/blagojevicboban/moodle-tiny_controllab/actions" target="_blank" rel="noreferrer noopener"><img src="https://github.com/blagojevicboban/moodle-tiny_controllab/actions/workflows/ci.yml/badge.svg" alt="Moodle Plugin CI"></a>
     <a href="https://moodle.org" target="_blank" rel="noreferrer noopener"><img src="https://img.shields.io/badge/Moodle-4.5%20to%205.3-orange.svg" alt="Moodle 4.5 to 5.3"></a>
@@ -8,16 +8,17 @@
   </div>
 
   <hr>
-  <p><strong>What's new in 0.1.0</strong></p>
+  <p><strong>What's new in 1.0.0</strong></p>
   <ul>
-    <li><strong>Skeleton:</strong> the toolbar button and the Insert menu item, working with the workspace of filter_controllab. The diagram editor arrives in the next versions.</li>
+    <li><strong>First stable release:</strong> full integration with ControlLab 1.0.0 (29 built-in exercises, block-diagram editor, live oscilloscope, PID tuner, Sensorbench, servo and process scenes, fuzzy logic and wiring exercises).</li>
+    <li><strong>Updated dependency:</strong> requires filter_controllab 1.0.0.</li>
   </ul>
 
   <hr>
   <p><strong>Core features</strong></p>
   <ul>
-    <li><strong>Insert and edit:</strong> a toolbar button and an Insert menu item open the ControlLab builder in a dialog; click an embedded system in the editor to reopen and edit it.</li>
-    <li><strong>Student view options:</strong> lock the system so students only watch it and change the allowed parameters, and show or hide the oscilloscope.</li>
+    <li><strong>Insert and edit:</strong> a toolbar button and an Insert menu item open the ControlLab builder in a modal dialog; click an embedded system in the editor to reopen and edit it.</li>
+    <li><strong>Student view options:</strong> lock the system in read-only mode and choose whether students see the oscilloscope.</li>
     <li><strong>Safe storage:</strong> the model is stored as escaped JSON in a data attribute and limited to 64 KB.</li>
     <li><strong>Languages:</strong> English, Serbian Latin and Serbian Cyrillic.</li>
   </ul>
@@ -27,14 +28,14 @@
   <p>ControlLab has three plugins that work together. Install the filter first.</p>
   <ul>
     <li><strong>ControlLab Viewer (filter_controllab):</strong> the control systems simulator. Runs in the browser; nothing to install on a server.</li>
-    <li><strong>ControlLab for TinyMCE (tiny_controllab):</strong> a TinyMCE button that inserts and edits programs in pages, books, lessons and quiz text. (this plugin)</li>
+    <li><strong>ControlLab for TinyMCE (tiny_controllab):</strong> a TinyMCE button that inserts and edits systems in pages, books, lessons and quiz text. (this plugin)</li>
     <li><strong>ControlLab question type (qtype_controllab):</strong> auto-graded control systems questions; the PHP server recomputes the grade by running the simulation.</li>
   </ul>
 
   <hr>
   <p><strong>Requirements and privacy</strong></p>
   <ul>
-    <li>Moodle 4.5 to 5.3 with the TinyMCE editor, and the ControlLab filter (filter_controllab) installed.</li>
+    <li>Moodle 4.5 to 5.3 with the TinyMCE editor and ControlLab Viewer (filter_controllab 1.0.0+) installed and enabled.</li>
     <li>The plugin stores no personal data. A capability controls who sees the button.</li>
   </ul>
 </div>
