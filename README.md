@@ -8,3 +8,12 @@ ControlLab systems in pages, books, lessons and quiz text. Requires `filter_cont
 Status: skeleton (0.1.0). See `docs/moodle-controllab/PLAN-00-controllab.md` in the codelabedu workspace for the plan.
 
 License: GNU GPL v3 or later.
+
+## Support the project
+
+This plugin is free and open source, and every feature in it stays free. If it is useful in your teaching, you can support its development:
+
+- [Sponsor on GitHub](https://github.com/sponsors/blagojevicboban)
+- [Donate via PayPal](https://paypal.me/blagojevicboban)
+
+A donation is voluntary. It does not unlock features or buy support. Bug reports and ideas are just as welcome in the issue tracker of this repository.
